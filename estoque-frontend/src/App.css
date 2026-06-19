@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+  background: #f5f5f5ba;
+}
+
+.container {
+  padding: 20px;
+}
+
+.dark {
+  background: #1e1e1e;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.527);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dark .card {
+  background: #2c2c2c;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+}
+
+.input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 100%;
+}
+
+.botao {
+  background: green;
+  color: rgba(255, 255, 255, 0.444);
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
